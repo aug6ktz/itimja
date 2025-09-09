@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ไอติมเอง - รองเท้าผ้าใบและกีฬา</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Kanit', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-white text-purple-600 p-2 rounded-full">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M2 18h20v2H2v-2zM13.5 2.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zM5.5 12.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5S7.83 11 7 11s-1.5.67-1.5 1.5zM9.5 15.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zM3.5 9.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5S5 11.83 5 11s-.67-1.5-1.5-1.5zM16 6l2.29 2.29 4.71-4.7L21.59 2 16 7.59 10.41 2 9 3.41 16 6z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold">ไอติมเอง</h1>
+                        <p class="text-sm opacity-90">รองเท้าผ้าใบและกีฬา</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#home" class="hover:text-yellow-300 transition-colors">หน้าแรก</a>
+                    <a href="#products" class="hover:text-yellow-300 transition-colors">สินค้า</a>
+                    <a href="#about" class="hover:text-yellow-300 transition-colors">เกี่ยวกับเรา</a>
+                    <a href="#contact" class="hover:text-yellow-300 transition-colors">ติดต่อ</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <button class="bg-white text-purple-600 px-4 py-2 rounded-full font-medium hover:bg-yellow-100 transition-colors">
+                        🛒 ตะกร้า (0)
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-5xl font-bold mb-6">รองเท้าคุณภาพ ราคาดี</h2>
+            <p class="text-xl mb-8 opacity-90">รองเท้าผ้าใบและกีฬาแบรนด์ดัง คัดสรรมาเพื่อคุณ</p>
+            <button onclick="scrollToProducts()" class="bg-yellow-400 text-purple-800 px-8 py-4 rounded-full text-lg font-semibold hover:bg-yellow-300 transition-colors shadow-lg">
+                ดูสินค้าทั้งหมด
+            </button>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12 text-gray-800">หมวดหมู่สินค้า</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center card-hover bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-2xl">
+                    <div class="text-6xl mb-4">👟</div>
+                    <h4 class="text-xl font-semibold mb-2 text-gray-800">รองเท้าผ้าใบ</h4>
+                    <p class="text-gray-600">สไตล์ทันสมัย ใส่สบาย</p>
+                </div>
+                <div class="text-center card-hover bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-2xl">
+                    <div class="text-6xl mb-4">⚽</div>
+                    <h4 class="text-xl font-semibold mb-2 text-gray-800">รองเท้ากีฬา</h4>
+                    <p class="text-gray-600">เพื่อการออกกำลังกาย</p>
+                </div>
+                <div class="text-center card-hover bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-2xl">
+                    <div class="text-6xl mb-4">🏃</div>
+                    <h4 class="text-xl font-semibold mb-2 text-gray-800">รองเท้าวิ่ง</h4>
+                    <p class="text-gray-600">เบาสบาย รองรับการวิ่ง</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12 text-gray-800">สินค้าแนะนำ</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" id="productGrid">
+                <!-- Products will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h3 class="text-3xl font-bold mb-8 text-gray-800">เกี่ยวกับ ไอติมเอง</h3>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                    เราคือร้านรองเท้าที่มุ่งมั่นในการนำเสนอรองเท้าผ้าใบและกีฬาคุณภาพดี 
+                    จากแบรนด์ชั้นนำทั่วโลก ด้วยราคาที่เป็นมิตรกับลูกค้าทุกคน 
+                    พร้อมบริการที่ใส่ใจในทุกรายละเอียด
+                </p>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">✨</div>
+                        <h4 class="font-semibold mb-2">คุณภาพดี</h4>
+                        <p class="text-gray-600">สินค้าแท้ 100%</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">💰</div>
+                        <h4 class="font-semibold mb-2">ราคาดี</h4>
+                        <p class="text-gray-600">เป็นมิตรกับกระเป๋า</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🚚</div>
+                        <h4 class="font-semibold mb-2">จัดส่งเร็ว</h4>
+                        <p class="text-gray-600">ส่งถึงบ้านคุณ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 gradient-bg text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <h3 class="text-3xl font-bold mb-8">ติดต่อเรา</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-semibold mb-4">ข้อมูลติดต่อ</h4>
+                        <p class="mb-2">📞 โทร: 02-xxx-xxxx</p>
+                        <p class="mb-2">📱 Line: @icecreameng</p>
+                        <p class="mb-2">📧 Email: info@icecreameng.com</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-4">เวลาทำการ</h4>
+                        <p class="mb-2">จันทร์ - เสาร์: 9:00 - 18:00</p>
+                        <p class="mb-2">อาทิตย์: 10:00 - 17:00</p>
+                        <p class="mb-2">หยุดวันหยุดนักขัตฤกษ์</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 ไอติมเอง - รองเท้าผ้าใบและกีฬา. สงวนลิขสิทธิ์.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Sample products data
+        const products = [
+            {
+                id: 1,
+                name: "รองเท้าผ้าใบคลาสสิค",
+                price: "฿1,590",
+                image: "👟",
+                category: "ผ้าใบ"
+            },
+            {
+                id: 2,
+                name: "รองเท้าวิ่งเบาสบาย",
+                price: "฿2,290",
+                image: "🏃‍♂️",
+                category: "วิ่ง"
+            },
+            {
+                id: 3,
+                name: "รองเท้าบาสเกตบอล",
+                price: "฿3,490",
+                image: "🏀",
+                category: "กีฬา"
+            },
+            {
+                id: 4,
+                name: "รองเท้าฟุตบอล",
+                price: "฿2,790",
+                image: "⚽",
+                category: "กีฬา"
+            },
+            {
+                id: 5,
+                name: "รองเท้าเทนนิส",
+                price: "฿2,190",
+                image: "🎾",
+                category: "กีฬา"
+            },
+            {
+                id: 6,
+                name: "รองเท้าลำลองสีขาว",
+                price: "฿1,390",
+                image: "👟",
+                category: "ผ้าใบ"
+            },
+            {
+                id: 7,
+                name: "รองเท้าไฮกิ้ง",
+                price: "฿2,990",
+                image: "🥾",
+                category: "กีฬา"
+            },
+            {
+                id: 8,
+                name: "รองเท้าสเก็ตบอร์ด",
+                price: "฿1,890",
+                image: "🛹",
+                category: "ผ้าใบ"
+            }
+        ];
+
+        let cart = [];
+
+        function loadProducts() {
+            const productGrid = document.getElementById('productGrid');
+            productGrid.innerHTML = '';
+
+            products.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'bg-white rounded-2xl shadow-lg overflow-hidden card-hover';
+                productCard.innerHTML = `
+                    <div class="p-6 text-center">
+                        <div class="text-6xl mb-4">${product.image}</div>
+                        <h4 class="font-semibold text-lg mb-2 text-gray-800">${product.name}</h4>
+                        <p class="text-sm text-gray-500 mb-3">${product.category}</p>
+                        <p class="text-2xl font-bold text-purple-600 mb-4">${product.price}</p>
+                        <button onclick="addToCart(${product.id})" class="w-full bg-purple-600 text-white py-3 rounded-full font-medium hover:bg-purple-700 transition-colors">
+                            เพิ่มลงตะกร้า
+                        </button>
+                    </div>
+                `;
+                productGrid.appendChild(productCard);
+            });
+        }
+
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (product) {
+                cart.push(product);
+                updateCartDisplay();
+                showNotification(`เพิ่ม ${product.name} ลงตะกร้าแล้ว!`);
+            }
+        }
+
+        function updateCartDisplay() {
+            const cartButton = document.querySelector('button:contains("ตะกร้า")') || 
+                             Array.from(document.querySelectorAll('button')).find(btn => btn.textContent.includes('ตะกร้า'));
+            if (cartButton) {
+                cartButton.innerHTML = `🛒 ตะกร้า (${cart.length})`;
+            }
+        }
+
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+
+            setTimeout(() => {
+                notification.remove();
+            }, 3000);
+        }
+
+        function scrollToProducts() {
+            document.getElementById('products').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Load products when page loads
+        document.addEventListener('DOMContentLoaded', loadProducts);
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97c4c19643bb7334',t:'MTc1NzQwMDY3Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
